@@ -3680,7 +3680,7 @@ u8 SamusTakeHazardDamage(struct SamusData* pData, struct Equipment* pEquipment, 
      * Lava        |    40%     |     50%      |   immune
      * Strong Acid |    50%     |     50%      |    75%
      */
-    if (pEquipment->suitMiscActivation & SMF_ALL_SUITS == SMF_ALL_SUITS)
+    if ((pEquipment->suitMiscActivation & SMF_ALL_SUITS) == SMF_ALL_SUITS)
     {
         // Has both suits, only check for acid
         if (hazard == HAZARD_TYPE_ACID)
